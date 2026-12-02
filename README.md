@@ -8,6 +8,10 @@
 
 - [2026-12-02 · DSH 插件最容易踩的五个坑](notes/2026-12-02-plugin-traps.md)
 
+## 脚本
+
+- [`scripts/slim-dsh.ps1`](scripts/slim-dsh.ps1) — 从 `~/.dsh` 收回硬盘，跳过正在运行的 profile。实测回收 2.43 GB。
+
 ## 约定
 
 - 每条都写「症状 → 判断 → 改动」，不写"首先其次"。
